@@ -12,105 +12,113 @@
 <body class="preloader-active">
   <!-- Full-Screen Branded Preloader -->
   <div id="mrPreloader" class="mr-preloader" role="status" aria-live="polite" aria-label="Loading MR MART">
-    <!-- Luxury Botanical & Halo Rings Backdrop -->
+    <!-- Top-Left & Bottom-Right Flowing Green Waves + Floating Leaves -->
     <div class="preloader-backdrop-art" aria-hidden="true">
-      <svg class="preloader-backdrop-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <!-- Soft aurora light beam -->
-        <polygon points="340,0 820,0 1080,900 540,900" fill="url(#plAurora)"/>
-        <!-- Concentric subtle halo rings -->
-        <circle cx="720" cy="450" r="230" stroke="#7be55c" stroke-opacity="0.1" stroke-width="1.2"/>
-        <circle cx="720" cy="450" r="340" stroke="#7be55c" stroke-opacity="0.08" stroke-width="1.2" stroke-dasharray="6 8"/>
-        <circle cx="720" cy="450" r="460" stroke="#7be55c" stroke-opacity="0.05" stroke-width="1"/>
-
-        <!-- Top-Left Lush Botanical Foliage -->
-        <g opacity="0.9">
-          <path d="M-30 160C50 40 210 10 290 90C190 140 80 185 -30 160Z" fill="#0d5c3f"/>
-          <path d="M-20 40C75 -10 190 5 240 65C150 95 55 105 -20 40Z" fill="#136f4d"/>
-          <path d="M35 230C80 130 160 105 225 145C165 200 100 245 35 230Z" fill="#19845a" fill-opacity="0.72"/>
-          <path d="M10 150C95 105 185 90 265 92" stroke="#53c944" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
-        </g>
-
-        <!-- Bottom-Left Lush Botanical Foliage -->
-        <g opacity="0.92">
-          <path d="M-40 840C45 710 195 660 295 755C185 815 70 875 -40 840Z" fill="#0c5439"/>
-          <path d="M20 920C105 805 240 770 335 845C225 905 110 945 20 920Z" fill="#14734f"/>
-          <path d="M-30 740C30 650 135 635 190 695C120 745 40 770 -30 740Z" fill="#1f8e60" fill-opacity="0.65"/>
-        </g>
-
-        <!-- Top-Right Lush Botanical Foliage -->
-        <g opacity="0.9">
-          <path d="M1480 120C1385 15 1230 10 1160 95C1260 140 1375 160 1480 120Z" fill="#0d5c3f"/>
-          <path d="M1470 230C1380 145 1270 135 1215 190C1295 235 1390 255 1470 230Z" fill="#177e56" fill-opacity="0.78"/>
-        </g>
-
-        <!-- Bottom-Right Lush Botanical Foliage -->
-        <g opacity="0.92">
-          <path d="M1480 810C1375 680 1215 655 1125 755C1235 815 1365 860 1480 810Z" fill="#0c5439"/>
-          <path d="M1430 920C1335 810 1200 790 1110 865C1220 915 1335 945 1430 920Z" fill="#14734f"/>
-        </g>
-
-        <!-- Soft Ambient Bokeh Orbs -->
-        <circle cx="290" cy="280" r="95" fill="#4fd143" fill-opacity="0.06" filter="url(#plBlur)"/>
-        <circle cx="1150" cy="610" r="115" fill="#8ee07b" fill-opacity="0.06" filter="url(#plBlur)"/>
-        <circle cx="1090" cy="240" r="80" fill="#ffd966" fill-opacity="0.05" filter="url(#plBlur)"/>
-
+      <!-- Top-Left Green Wave Ribbon -->
+      <svg class="pl-wave-tl" width="460" height="220" viewBox="0 0 460 220" fill="none">
+        <path d="M0 0H420C330 62 180 58 0 185V0Z" fill="url(#waveTL1)"/>
+        <path d="M0 0H330C235 48 125 65 0 155V0Z" fill="url(#waveTL2)" fill-opacity="0.72"/>
+        <path d="M0 198C135 90 285 95 445 0" stroke="#7bd64b" stroke-opacity="0.55" stroke-width="2.2" fill="none"/>
         <defs>
-          <linearGradient id="plAurora" x1="580" y1="0" x2="820" y2="900" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#8ee07b" stop-opacity="0.09"/>
-            <stop offset="0.55" stop-color="#4fd143" stop-opacity="0.04"/>
-            <stop offset="1" stop-color="#073D2A" stop-opacity="0"/>
+          <linearGradient id="waveTL1" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#228622"/>
+            <stop offset="0.6" stop-color="#65cc37"/>
+            <stop offset="1" stop-color="#c3eba9"/>
           </linearGradient>
-          <filter id="plBlur" x="-30%" y="-30%" width="160%" height="160%">
-            <feGaussianBlur stdDeviation="24"/>
-          </filter>
+          <linearGradient id="waveTL2" x1="0" y1="0" x2="280" y2="110" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#176c19"/>
+            <stop offset="1" stop-color="#76d845"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <!-- Bottom-Right Green Wave Ribbon -->
+      <svg class="pl-wave-br" width="520" height="240" viewBox="0 0 520 240" fill="none">
+        <path d="M520 240H40C165 182 325 170 520 18V240Z" fill="url(#waveBR1)"/>
+        <path d="M520 240H145C260 190 385 150 520 62V240Z" fill="url(#waveBR2)" fill-opacity="0.82"/>
+        <path d="M18 238C180 165 345 148 520 0" stroke="#98e66e" stroke-opacity="0.6" stroke-width="2.4" fill="none"/>
+        <defs>
+          <linearGradient id="waveBR1" x1="520" y1="240" x2="140" y2="120" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1b771c"/>
+            <stop offset="0.55" stop-color="#6fd33f"/>
+            <stop offset="1" stop-color="#d2f2bc"/>
+          </linearGradient>
+          <linearGradient id="waveBR2" x1="520" y1="240" x2="220" y2="130" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#145f16"/>
+            <stop offset="1" stop-color="#4bb82e"/>
+          </linearGradient>
         </defs>
       </svg>
     </div>
 
-    <!-- Floating Background Illustrations -->
+    <!-- Floating Realistic Leaves -->
     <div class="preloader-bg-floats" aria-hidden="true">
-      <svg class="pl-float pl-leaf-1" width="44" height="44" viewBox="0 0 64 64" fill="none">
-        <path d="M10 52C12 28 30 12 54 10C52 34 36 50 10 52Z" fill="#59c844" fill-opacity="0.45"/>
-        <path d="M15 47C26 35 38 24 49 15" stroke="#9be885" stroke-width="1.8" stroke-opacity="0.5" stroke-linecap="round"/>
+      <!-- Top-Left Leaf -->
+      <svg class="pl-float pl-leaf-tl" width="58" height="44" viewBox="0 0 70 54" fill="none">
+        <path d="M6 12C28 4 52 14 64 42C36 46 14 34 6 12Z" fill="url(#leafGrad1)"/>
+        <path d="M9 14C28 21 44 29 61 40" stroke="#b9f28d" stroke-width="1.6" stroke-linecap="round"/>
+        <defs>
+          <linearGradient id="leafGrad1" x1="6" y1="10" x2="64" y2="42" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7cd643"/>
+            <stop offset="1" stop-color="#2c8f22"/>
+          </linearGradient>
+        </defs>
       </svg>
-      <svg class="pl-float pl-leaf-2" width="36" height="36" viewBox="0 0 64 64" fill="none">
-        <path d="M12 14C34 12 48 26 52 50C28 48 14 34 12 14Z" fill="#7ce063" fill-opacity="0.38"/>
+      <!-- Bottom-Left Leaf -->
+      <svg class="pl-float pl-leaf-bl" width="54" height="46" viewBox="0 0 64 54" fill="none">
+        <path d="M8 46C12 22 32 8 56 8C52 34 34 46 8 46Z" fill="url(#leafGrad2)"/>
+        <path d="M11 43C25 30 39 20 53 11" stroke="#c3f49c" stroke-width="1.6" stroke-linecap="round"/>
+        <defs>
+          <linearGradient id="leafGrad2" x1="8" y1="46" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#3ca22b"/>
+            <stop offset="1" stop-color="#87dc4f"/>
+          </linearGradient>
+        </defs>
       </svg>
-      <svg class="pl-float pl-tomato" width="38" height="38" viewBox="0 0 48 48" fill="none">
-        <circle cx="24" cy="27" r="14" fill="#e64336" fill-opacity="0.88"/>
-        <ellipse cx="19" cy="22" rx="4" ry="2.2" transform="rotate(-25 19 22)" fill="#ff8f85" fill-opacity="0.55"/>
-        <path d="M24 14C22 10 18 9 15 11C18 13 21 14 24 14ZM24 14C26 10 30 9 33 11C30 13 27 14 24 14ZM24 14V8" stroke="#62d14b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Soft Blurred Mid-Left Leaf -->
+      <svg class="pl-float pl-leaf-blur-l" width="66" height="42" viewBox="0 0 70 48" fill="none">
+        <path d="M4 26C22 8 48 6 66 20C48 38 22 40 4 26Z" fill="#77d446" fill-opacity="0.35"/>
       </svg>
-      <svg class="pl-float pl-apple" width="36" height="36" viewBox="0 0 48 48" fill="none">
-        <path d="M24 16C18 14 11 18 11 26C11 35 17 41 22 41C23.4 41 24 40.2 24 40.2C24 40.2 24.6 41 26 41C31 41 37 35 37 26C37 18 30 14 24 16Z" fill="#dc352e" fill-opacity="0.88"/>
-        <path d="M24 15C24 11 26 8 29 7" stroke="#c99562" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M25 12C27 8 32 7 35 10C32 13 28 14 25 12Z" fill="#6ad44e"/>
+      <!-- Top-Right Large Leaf -->
+      <svg class="pl-float pl-leaf-tr" width="84" height="68" viewBox="0 0 84 68" fill="none">
+        <path d="M8 60C16 26 42 8 78 6C70 42 44 60 8 60Z" fill="url(#leafGrad3)"/>
+        <path d="M12 56C32 39 52 24 74 10" stroke="#c2f498" stroke-width="1.8" stroke-linecap="round"/>
+        <defs>
+          <linearGradient id="leafGrad3" x1="8" y1="60" x2="78" y2="6" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2f9324"/>
+            <stop offset="1" stop-color="#7fd848"/>
+          </linearGradient>
+        </defs>
       </svg>
-      <svg class="pl-float pl-citrus" width="34" height="34" viewBox="0 0 48 48" fill="none">
-        <circle cx="24" cy="24" r="14" fill="#f7a623" fill-opacity="0.85"/>
-        <circle cx="24" cy="24" r="10.5" fill="#ffd269" fill-opacity="0.45"/>
-        <path d="M24 13V35M13 24H35M16.5 16.5L31.5 31.5M31.5 16.5L16.5 31.5" stroke="#fff3cf" stroke-width="1.4" stroke-opacity="0.6"/>
+      <!-- Mid-Right Small Leaf -->
+      <svg class="pl-float pl-leaf-mr" width="38" height="30" viewBox="0 0 48 38" fill="none">
+        <path d="M4 10C20 4 36 12 44 30C24 32 10 24 4 10Z" fill="#5ec336"/>
+        <path d="M7 12C19 17 30 22 41 28" stroke="#c5f5a0" stroke-width="1.3" stroke-linecap="round"/>
       </svg>
-      <svg class="pl-float pl-leaf-3" width="50" height="50" viewBox="0 0 64 64" fill="none">
-        <path d="M10 52C12 28 30 12 54 10C52 34 36 50 10 52Z" fill="#49b838" fill-opacity="0.34"/>
+      <!-- Soft Blurred Mid-Right Leaf -->
+      <svg class="pl-float pl-leaf-blur-r" width="76" height="58" viewBox="0 0 80 60" fill="none">
+        <path d="M6 52C18 22 44 8 74 10C62 40 36 54 6 52Z" fill="#6ac93e" fill-opacity="0.32"/>
       </svg>
     </div>
 
     <div class="preloader-stage">
-      <!-- MR MART Brand Lockup -->
+      <!-- Horizontal MR MART Logo Lockup -->
       <div class="preloader-brand">
-        <div class="preloader-logo-badge">
-          <svg width="46" height="42" viewBox="0 0 52 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M22 15C20 8.5 25.5 3 32.5 3C32.5 9.5 28 15 22 15Z" fill="#7be55c"/>
-            <path d="M27.5 16C28.8 10 35 6.5 41.5 8.5C39.2 14.5 33.8 17.8 27.5 16Z" fill="#42bd33"/>
-            <path d="M4 7.5H10.5L15.6 29.2C15.9 30.5 17 31.4 18.4 31.4H37.8C39.2 31.4 40.3 30.4 40.7 29.1L44 15.5H13" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18.5 20.5H40.5" stroke="#7be55c" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M20 25.8H38.5" stroke="#7be55c" stroke-width="2.2" stroke-linecap="round"/>
-            <circle cx="19.5" cy="38.5" r="3.4" fill="#ffffff"/>
-            <circle cx="36" cy="38.5" r="3.4" fill="#ffffff"/>
+        <div class="preloader-brand-row">
+          <svg class="preloader-logo-cart" width="74" height="62" viewBox="0 0 64 54" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M27 17C25 9 31 3 39 3C39 11 33 17 27 17Z" fill="#6fd443"/>
+            <path d="M33 18C35 11 42 7 49 9.5C46 16.5 40 20 33 18Z" fill="#2c9224"/>
+            <path d="M4 9H12.5L19 35C19.4 36.6 20.8 37.7 22.4 37.7H46.5C48.1 37.7 49.5 36.6 49.9 35L54 18.5H15.5" stroke="#2c9224" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.5 24.5H50.5" stroke="#3da82e" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M24 31H48" stroke="#3da82e" stroke-width="2.6" stroke-linecap="round"/>
+            <path d="M31 19.5V37M40 19.5V37" stroke="#3da82e" stroke-width="2.4" stroke-linecap="round"/>
+            <circle cx="24" cy="45.5" r="4" fill="#2c9224"/>
+            <circle cx="24" cy="45.5" r="1.5" fill="#ffffff"/>
+            <circle cx="44" cy="45.5" r="4" fill="#2c9224"/>
+            <circle cx="44" cy="45.5" r="1.5" fill="#ffffff"/>
           </svg>
+          <h2 class="preloader-brand-name"><span>MR</span> <span class="brand-green">MART</span></h2>
         </div>
-        <h2 class="preloader-brand-name">MR MART</h2>
         <div class="preloader-tagline-row">
           <span class="tagline-line"></span>
           <p class="preloader-tagline">SHOP FRESH. LIVE HEALTHY.</p>
@@ -118,100 +126,35 @@
         </div>
       </div>
 
-      <!-- Animated Rolling Grocery Trolley with One-by-One Product Drops -->
+      <!-- Exact Reference Chrome Wire Trolley -->
       <div class="preloader-track-stage" aria-hidden="true">
-        <div class="preloader-ground-line"></div>
         <div class="trolley-rig" id="trolleyRig">
-          <div class="trolley-basket-glow"></div>
-          <svg class="trolley-svg" width="210" height="156" viewBox="0 0 220 164" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Produce Items (Drop In One-by-One) -->
-            <g class="drop-item drop-1" id="dropItem1">
-              <!-- Fresh Green Lettuce -->
-              <path d="M68 78C56 66 60 46 77 44C84 33 102 36 108 49C116 43 128 50 126 64C132 70 126 82 115 82H74C70 82 68 80 68 78Z" fill="#4fd143"/>
-              <path d="M74 70C79 58 92 52 105 56" stroke="#a6f797" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.75"/>
-            </g>
-
-            <g class="drop-item drop-2" id="dropItem2">
-              <!-- Ripe Red Tomato -->
-              <circle cx="88" cy="71" r="15" fill="#f04235"/>
-              <ellipse cx="82" cy="65" rx="4" ry="2.2" transform="rotate(-24 82 65)" fill="#ff9e96" fill-opacity="0.6"/>
-              <path d="M88 57C86 53 82 52 79 55C82 57 85 57 88 57ZM88 57C90 53 94 52 97 55C94 57 91 57 88 57ZM88 57V51" stroke="#53c93f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-
-            <g class="drop-item drop-3" id="dropItem3">
-              <!-- Glossy Red Apple -->
-              <path d="M116 48C107 46 100 53 100 63C100 73 107 82 114 82C116 82 118 81 118 81C118 81 120 82 122 82C129 82 136 73 136 63C136 53 129 46 120 48H116Z" fill="#e6352e"/>
-              <ellipse cx="109" cy="59" rx="3.2" ry="5.5" transform="rotate(-18 109 59)" fill="#ff8f8a" fill-opacity="0.5"/>
-              <path d="M118 48C118 43 120 39 123 37" stroke="#854f27" stroke-width="2.4" stroke-linecap="round"/>
-              <path d="M119 44C123 38 130 38 133 42C129 46 123 46 119 44Z" fill="#67d94e"/>
-            </g>
-
-            <g class="drop-item drop-4" id="dropItem4">
-              <!-- Fresh Orange Carrot -->
-              <path d="M144 33C148 25 155 22 160 26M147 36C154 31 161 32 164 37M142 37C140 29 144 23 149 21" stroke="#53cc44" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M128 80L141 37C143 33 151 35 152 41L144 82H128Z" fill="#ff7b24"/>
-              <path d="M138 47L147 49M135 58L145 60" stroke="#d9580e" stroke-width="1.8" stroke-linecap="round"/>
-            </g>
-
-            <g class="drop-item drop-5" id="dropItem5">
-              <!-- Ripe Yellow Banana -->
-              <path d="M149 80C160 66 172 52 171 39C178 44 181 64 167 80H149Z" fill="#ffd429"/>
-              <path d="M170 37L172 41" stroke="#855b14" stroke-width="2.5" stroke-linecap="round"/>
-            </g>
-
-            <!-- Trolley Handle & Frame -->
-            <path d="M26 42H42L59 124H168" stroke="#d9efe2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 42H34" stroke="#7be55c" stroke-width="6.5" stroke-linecap="round"/>
-            <path d="M62 124L57 135H167" stroke="#b9dec9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-            <!-- Woven Trolley Basket Compartment -->
-            <g class="trolley-basket-body">
-              <path d="M51 78H182L170 120C168.6 124.8 164.2 128 159 128H65C59.8 128 55.4 124.8 54 120L51 78Z" fill="url(#trolleyBasketGrad)"/>
-              <rect x="44" y="71" width="144" height="11" rx="5.5" fill="#dfa25c" stroke="#9e6228" stroke-width="1.8"/>
-              <path d="M58 94H174M61 109H171" stroke="#8a521d" stroke-width="1.8" stroke-opacity="0.42"/>
-              <path d="M78 82L82 128M104 82L106 128M130 82L128 128M156 82L152 128" stroke="#8a521d" stroke-width="1.8" stroke-opacity="0.36"/>
-              <!-- MR MART Front Badge -->
-              <rect x="89" y="88" width="54" height="24" rx="6.5" fill="#073D2A" stroke="#7be55c" stroke-width="1.5"/>
-              <text x="116" y="103.5" text-anchor="middle" fill="#ffffff" font-family="Poppins, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4">MR MART</text>
-            </g>
-
-            <!-- Rotating Wheels -->
-            <g class="trolley-wheel wheel-left">
-              <circle cx="72" cy="146" r="12" fill="#0c2e20" stroke="#d9efe2" stroke-width="3.2"/>
-              <circle cx="72" cy="146" r="4" fill="#7be55c"/>
-              <path d="M72 136V156M62 146H82" stroke="#8ee07b" stroke-width="1.4" stroke-opacity="0.6"/>
-            </g>
-            <g class="trolley-wheel wheel-right">
-              <circle cx="156" cy="146" r="12" fill="#0c2e20" stroke="#d9efe2" stroke-width="3.2"/>
-              <circle cx="156" cy="146" r="4" fill="#7be55c"/>
-              <path d="M156 136V156M146 146H166" stroke="#8ee07b" stroke-width="1.4" stroke-opacity="0.6"/>
-            </g>
-
-            <defs>
-              <linearGradient id="trolleyBasketGrad" x1="51" y1="78" x2="182" y2="128" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#e3a45d"/>
-                <stop offset="0.55" stop-color="#c6803b"/>
-                <stop offset="1" stop-color="#a16123"/>
-              </linearGradient>
-            </defs>
-          </svg>
+          <img src="images/preloader-trolley.png" alt="MR MART grocery trolley with fresh produce" class="preloader-trolley-img" />
         </div>
       </div>
 
       <!-- Heading & Subtitle -->
       <div class="preloader-copy">
-        <h1 class="preloader-title">Freshness is on the way!</h1>
+        <h1 class="preloader-title"><span>Freshness</span> is on the way!</h1>
         <p class="preloader-subtitle">Preparing your shopping experience...</p>
       </div>
 
-      <!-- Progress Bar & Percentage -->
+      <!-- Striped Progress Bar + Right Percentage -->
       <div class="preloader-progress-wrap">
-        <div class="preloader-progress-track">
-          <div class="preloader-progress-fill" id="preloaderBar"></div>
-        </div>
-        <div class="preloader-progress-meta">
-          <span class="preloader-status-label" id="preloaderStatus">Loading fresh produce...</span>
+        <div class="preloader-progress-row">
+          <div class="preloader-progress-track">
+            <div class="preloader-progress-fill" id="preloaderBar"></div>
+          </div>
           <span class="preloader-percent" id="preloaderPercent">0%</span>
+        </div>
+        <div class="preloader-status-row">
+          <span class="status-line"></span>
+          <svg width="16" height="14" viewBox="0 0 24 20" fill="none" aria-hidden="true">
+            <path d="M2 16C4 7 12 2 22 2C20 11 12 16 2 16Z" fill="#5dc636"/>
+            <path d="M4 14.5C9.5 10.5 15 7 20.5 3.5" stroke="#c3f49c" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="preloader-status-label" id="preloaderStatus">Loading fresh produce...</span>
+          <span class="status-line"></span>
         </div>
       </div>
     </div>

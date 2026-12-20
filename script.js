@@ -6,12 +6,9 @@
   const percentEl = document.getElementById("preloaderPercent");
   const statusEl = document.getElementById("preloaderStatus");
   const trolleyRig = document.getElementById("trolleyRig");
-  const dropItems = [1, 2, 3, 4, 5].map((n) => document.getElementById(`dropItem${n}`)).filter(Boolean);
 
   const startTime = performance.now();
-  const enterDurationMs = 700;
-  const dropIntervalMs = 240;
-  const minReadyTimeMs = enterDurationMs + dropItems.length * dropIntervalMs + 280;
+  const minDisplayMs = 1100;
   const fallbackTimeoutMs = 8000;
 
   const images = Array.from(document.querySelectorAll("img"));
@@ -23,8 +20,6 @@
 
   let displayProgress = 0;
   let targetProgress = 12;
-  let droppedCount = 0;
-  let lastDropTime = 0;
 
   function computeTarget() {
     if (fallbackReached || (windowLoaded && settledImages >= totalImages)) {
@@ -61,32 +56,10 @@
     );
   }
 
-  // Sensible fallback timeout so visitors are never stuck on slow/hanging resources
   const fallbackTimer = setTimeout(() => {
     fallbackReached = true;
     computeTarget();
   }, fallbackTimeoutMs);
-
-  function dropNextItem(now) {
-    if (droppedCount >= dropItems.length) return;
-    const elapsed = now - startTime;
-    if (elapsed < enterDurationMs) return;
-    if (lastDropTime !== 0 && now - lastDropTime < dropIntervalMs) return;
-    // Tie each product drop to actual progress milestones unless loading already completed
-    const requiredProgress = 18 + droppedCount * 15;
-    if (targetProgress < 100 && displayProgress < requiredProgress) return;
-
-    const item = dropItems[droppedCount];
-    item.classList.add("is-dropped");
-    droppedCount += 1;
-    lastDropTime = now;
-
-    if (trolleyRig) {
-      trolleyRig.classList.remove("is-catching");
-      void trolleyRig.offsetWidth;
-      trolleyRig.classList.add("is-catching");
-    }
-  }
 
   function updateUI(value) {
     const rounded = Math.round(value);
@@ -95,12 +68,12 @@
 
     if (rounded >= 100) {
       statusEl.textContent = "Freshness ready!";
-    } else if (droppedCount >= 4) {
-      statusEl.textContent = "Packing your basket...";
-    } else if (droppedCount >= 1) {
-      statusEl.textContent = "Adding fresh groceries...";
+    } else if (rounded >= 85) {
+      statusEl.textContent = "Almost ready...";
+    } else if (rounded >= 45) {
+      statusEl.textContent = "Packing fresh groceries...";
     } else {
-      statusEl.textContent = "Bringing your trolley...";
+      statusEl.textContent = "Loading fresh produce...";
     }
   }
 
@@ -117,15 +90,12 @@
 
   function tick(now) {
     const elapsed = now - startTime;
-    dropNextItem(now);
-
-    const allDropped = droppedCount >= dropItems.length;
-    const readyToFinish = targetProgress === 100 && allDropped && elapsed >= minReadyTimeMs;
+    const readyToFinish = targetProgress === 100 && elapsed >= minDisplayMs;
     const effectiveTarget = readyToFinish ? 100 : Math.min(targetProgress, 96);
 
     if (displayProgress < effectiveTarget) {
       const diff = effectiveTarget - displayProgress;
-      const step = Math.max(0.65, diff * 0.14);
+      const step = Math.max(0.7, diff * 0.14);
       displayProgress = Math.min(effectiveTarget, displayProgress + step);
       updateUI(displayProgress);
     }
@@ -135,11 +105,9 @@
       displayProgress = 100;
       updateUI(100);
 
-      // Roll the loaded trolley off to the right before fading out
       if (trolleyRig) {
-        trolleyRig.classList.remove("is-catching");
         trolleyRig.classList.add("phase-exit");
-        setTimeout(hidePreloader, 600);
+        setTimeout(hidePreloader, 540);
       } else {
         setTimeout(hidePreloader, 180);
       }
