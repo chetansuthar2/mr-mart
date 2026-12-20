@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR MART — Shop Fresh. Live Healthy.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="preloader-active">
+  <!-- Full-Screen Branded Preloader -->
+  <div id="mrPreloader" class="mr-preloader" role="status" aria-live="polite" aria-label="Loading MR MART">
+    <!-- Luxury Botanical & Halo Rings Backdrop -->
+    <div class="preloader-backdrop-art" aria-hidden="true">
+      <svg class="preloader-backdrop-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Soft aurora light beam -->
+        <polygon points="340,0 820,0 1080,900 540,900" fill="url(#plAurora)"/>
+        <!-- Concentric subtle halo rings -->
+        <circle cx="720" cy="450" r="230" stroke="#7be55c" stroke-opacity="0.1" stroke-width="1.2"/>
+        <circle cx="720" cy="450" r="340" stroke="#7be55c" stroke-opacity="0.08" stroke-width="1.2" stroke-dasharray="6 8"/>
+        <circle cx="720" cy="450" r="460" stroke="#7be55c" stroke-opacity="0.05" stroke-width="1"/>
+
+        <!-- Top-Left Lush Botanical Foliage -->
+        <g opacity="0.9">
+          <path d="M-30 160C50 40 210 10 290 90C190 140 80 185 -30 160Z" fill="#0d5c3f"/>
+          <path d="M-20 40C75 -10 190 5 240 65C150 95 55 105 -20 40Z" fill="#136f4d"/>
+          <path d="M35 230C80 130 160 105 225 145C165 200 100 245 35 230Z" fill="#19845a" fill-opacity="0.72"/>
+          <path d="M10 150C95 105 185 90 265 92" stroke="#53c944" stroke-opacity="0.22" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Bottom-Left Lush Botanical Foliage -->
+        <g opacity="0.92">
+          <path d="M-40 840C45 710 195 660 295 755C185 815 70 875 -40 840Z" fill="#0c5439"/>
+          <path d="M20 920C105 805 240 770 335 845C225 905 110 945 20 920Z" fill="#14734f"/>
+          <path d="M-30 740C30 650 135 635 190 695C120 745 40 770 -30 740Z" fill="#1f8e60" fill-opacity="0.65"/>
+        </g>
+
+        <!-- Top-Right Lush Botanical Foliage -->
+        <g opacity="0.9">
+          <path d="M1480 120C1385 15 1230 10 1160 95C1260 140 1375 160 1480 120Z" fill="#0d5c3f"/>
+          <path d="M1470 230C1380 145 1270 135 1215 190C1295 235 1390 255 1470 230Z" fill="#177e56" fill-opacity="0.78"/>
+        </g>
+
+        <!-- Bottom-Right Lush Botanical Foliage -->
+        <g opacity="0.92">
+          <path d="M1480 810C1375 680 1215 655 1125 755C1235 815 1365 860 1480 810Z" fill="#0c5439"/>
+          <path d="M1430 920C1335 810 1200 790 1110 865C1220 915 1335 945 1430 920Z" fill="#14734f"/>
+        </g>
+
+        <!-- Soft Ambient Bokeh Orbs -->
+        <circle cx="290" cy="280" r="95" fill="#4fd143" fill-opacity="0.06" filter="url(#plBlur)"/>
+        <circle cx="1150" cy="610" r="115" fill="#8ee07b" fill-opacity="0.06" filter="url(#plBlur)"/>
+        <circle cx="1090" cy="240" r="80" fill="#ffd966" fill-opacity="0.05" filter="url(#plBlur)"/>
+
+        <defs>
+          <linearGradient id="plAurora" x1="580" y1="0" x2="820" y2="900" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#8ee07b" stop-opacity="0.09"/>
+            <stop offset="0.55" stop-color="#4fd143" stop-opacity="0.04"/>
+            <stop offset="1" stop-color="#073D2A" stop-opacity="0"/>
+          </linearGradient>
+          <filter id="plBlur" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="24"/>
+          </filter>
+        </defs>
+      </svg>
+    </div>
+
+    <!-- Floating Background Illustrations -->
+    <div class="preloader-bg-floats" aria-hidden="true">
+      <svg class="pl-float pl-leaf-1" width="44" height="44" viewBox="0 0 64 64" fill="none">
+        <path d="M10 52C12 28 30 12 54 10C52 34 36 50 10 52Z" fill="#59c844" fill-opacity="0.45"/>
+        <path d="M15 47C26 35 38 24 49 15" stroke="#9be885" stroke-width="1.8" stroke-opacity="0.5" stroke-linecap="round"/>
+      </svg>
+      <svg class="pl-float pl-leaf-2" width="36" height="36" viewBox="0 0 64 64" fill="none">
+        <path d="M12 14C34 12 48 26 52 50C28 48 14 34 12 14Z" fill="#7ce063" fill-opacity="0.38"/>
+      </svg>
+      <svg class="pl-float pl-tomato" width="38" height="38" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="27" r="14" fill="#e64336" fill-opacity="0.88"/>
+        <ellipse cx="19" cy="22" rx="4" ry="2.2" transform="rotate(-25 19 22)" fill="#ff8f85" fill-opacity="0.55"/>
+        <path d="M24 14C22 10 18 9 15 11C18 13 21 14 24 14ZM24 14C26 10 30 9 33 11C30 13 27 14 24 14ZM24 14V8" stroke="#62d14b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <svg class="pl-float pl-apple" width="36" height="36" viewBox="0 0 48 48" fill="none">
+        <path d="M24 16C18 14 11 18 11 26C11 35 17 41 22 41C23.4 41 24 40.2 24 40.2C24 40.2 24.6 41 26 41C31 41 37 35 37 26C37 18 30 14 24 16Z" fill="#dc352e" fill-opacity="0.88"/>
+        <path d="M24 15C24 11 26 8 29 7" stroke="#c99562" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M25 12C27 8 32 7 35 10C32 13 28 14 25 12Z" fill="#6ad44e"/>
+      </svg>
+      <svg class="pl-float pl-citrus" width="34" height="34" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="14" fill="#f7a623" fill-opacity="0.85"/>
+        <circle cx="24" cy="24" r="10.5" fill="#ffd269" fill-opacity="0.45"/>
+        <path d="M24 13V35M13 24H35M16.5 16.5L31.5 31.5M31.5 16.5L16.5 31.5" stroke="#fff3cf" stroke-width="1.4" stroke-opacity="0.6"/>
+      </svg>
+      <svg class="pl-float pl-leaf-3" width="50" height="50" viewBox="0 0 64 64" fill="none">
+        <path d="M10 52C12 28 30 12 54 10C52 34 36 50 10 52Z" fill="#49b838" fill-opacity="0.34"/>
+      </svg>
+    </div>
+
+    <div class="preloader-stage">
+      <!-- MR MART Brand Lockup -->
+      <div class="preloader-brand">
+        <div class="preloader-logo-badge">
+          <svg width="46" height="42" viewBox="0 0 52 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M22 15C20 8.5 25.5 3 32.5 3C32.5 9.5 28 15 22 15Z" fill="#7be55c"/>
+            <path d="M27.5 16C28.8 10 35 6.5 41.5 8.5C39.2 14.5 33.8 17.8 27.5 16Z" fill="#42bd33"/>
+            <path d="M4 7.5H10.5L15.6 29.2C15.9 30.5 17 31.4 18.4 31.4H37.8C39.2 31.4 40.3 30.4 40.7 29.1L44 15.5H13" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.5 20.5H40.5" stroke="#7be55c" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M20 25.8H38.5" stroke="#7be55c" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="19.5" cy="38.5" r="3.4" fill="#ffffff"/>
+            <circle cx="36" cy="38.5" r="3.4" fill="#ffffff"/>
+          </svg>
+        </div>
+        <h2 class="preloader-brand-name">MR MART</h2>
+        <div class="preloader-tagline-row">
+          <span class="tagline-line"></span>
+          <p class="preloader-tagline">SHOP FRESH. LIVE HEALTHY.</p>
+          <span class="tagline-line"></span>
+        </div>
+      </div>
+
+      <!-- Animated Rolling Grocery Trolley with One-by-One Product Drops -->
+      <div class="preloader-track-stage" aria-hidden="true">
+        <div class="preloader-ground-line"></div>
+        <div class="trolley-rig" id="trolleyRig">
+          <div class="trolley-basket-glow"></div>
+          <svg class="trolley-svg" width="210" height="156" viewBox="0 0 220 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Produce Items (Drop In One-by-One) -->
+            <g class="drop-item drop-1" id="dropItem1">
+              <!-- Fresh Green Lettuce -->
+              <path d="M68 78C56 66 60 46 77 44C84 33 102 36 108 49C116 43 128 50 126 64C132 70 126 82 115 82H74C70 82 68 80 68 78Z" fill="#4fd143"/>
+              <path d="M74 70C79 58 92 52 105 56" stroke="#a6f797" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.75"/>
+            </g>
+
+            <g class="drop-item drop-2" id="dropItem2">
+              <!-- Ripe Red Tomato -->
+              <circle cx="88" cy="71" r="15" fill="#f04235"/>
+              <ellipse cx="82" cy="65" rx="4" ry="2.2" transform="rotate(-24 82 65)" fill="#ff9e96" fill-opacity="0.6"/>
+              <path d="M88 57C86 53 82 52 79 55C82 57 85 57 88 57ZM88 57C90 53 94 52 97 55C94 57 91 57 88 57ZM88 57V51" stroke="#53c93f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <g class="drop-item drop-3" id="dropItem3">
+              <!-- Glossy Red Apple -->
+              <path d="M116 48C107 46 100 53 100 63C100 73 107 82 114 82C116 82 118 81 118 81C118 81 120 82 122 82C129 82 136 73 136 63C136 53 129 46 120 48H116Z" fill="#e6352e"/>
+              <ellipse cx="109" cy="59" rx="3.2" ry="5.5" transform="rotate(-18 109 59)" fill="#ff8f8a" fill-opacity="0.5"/>
+              <path d="M118 48C118 43 120 39 123 37" stroke="#854f27" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M119 44C123 38 130 38 133 42C129 46 123 46 119 44Z" fill="#67d94e"/>
+            </g>
+
+            <g class="drop-item drop-4" id="dropItem4">
+              <!-- Fresh Orange Carrot -->
+              <path d="M144 33C148 25 155 22 160 26M147 36C154 31 161 32 164 37M142 37C140 29 144 23 149 21" stroke="#53cc44" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M128 80L141 37C143 33 151 35 152 41L144 82H128Z" fill="#ff7b24"/>
+              <path d="M138 47L147 49M135 58L145 60" stroke="#d9580e" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+
+            <g class="drop-item drop-5" id="dropItem5">
+              <!-- Ripe Yellow Banana -->
+              <path d="M149 80C160 66 172 52 171 39C178 44 181 64 167 80H149Z" fill="#ffd429"/>
+              <path d="M170 37L172 41" stroke="#855b14" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+
+            <!-- Trolley Handle & Frame -->
+            <path d="M26 42H42L59 124H168" stroke="#d9efe2" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 42H34" stroke="#7be55c" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M62 124L57 135H167" stroke="#b9dec9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Woven Trolley Basket Compartment -->
+            <g class="trolley-basket-body">
+              <path d="M51 78H182L170 120C168.6 124.8 164.2 128 159 128H65C59.8 128 55.4 124.8 54 120L51 78Z" fill="url(#trolleyBasketGrad)"/>
+              <rect x="44" y="71" width="144" height="11" rx="5.5" fill="#dfa25c" stroke="#9e6228" stroke-width="1.8"/>
+              <path d="M58 94H174M61 109H171" stroke="#8a521d" stroke-width="1.8" stroke-opacity="0.42"/>
+              <path d="M78 82L82 128M104 82L106 128M130 82L128 128M156 82L152 128" stroke="#8a521d" stroke-width="1.8" stroke-opacity="0.36"/>
+              <!-- MR MART Front Badge -->
+              <rect x="89" y="88" width="54" height="24" rx="6.5" fill="#073D2A" stroke="#7be55c" stroke-width="1.5"/>
+              <text x="116" y="103.5" text-anchor="middle" fill="#ffffff" font-family="Poppins, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.4">MR MART</text>
+            </g>
+
+            <!-- Rotating Wheels -->
+            <g class="trolley-wheel wheel-left">
+              <circle cx="72" cy="146" r="12" fill="#0c2e20" stroke="#d9efe2" stroke-width="3.2"/>
+              <circle cx="72" cy="146" r="4" fill="#7be55c"/>
+              <path d="M72 136V156M62 146H82" stroke="#8ee07b" stroke-width="1.4" stroke-opacity="0.6"/>
+            </g>
+            <g class="trolley-wheel wheel-right">
+              <circle cx="156" cy="146" r="12" fill="#0c2e20" stroke="#d9efe2" stroke-width="3.2"/>
+              <circle cx="156" cy="146" r="4" fill="#7be55c"/>
+              <path d="M156 136V156M146 146H166" stroke="#8ee07b" stroke-width="1.4" stroke-opacity="0.6"/>
+            </g>
+
+            <defs>
+              <linearGradient id="trolleyBasketGrad" x1="51" y1="78" x2="182" y2="128" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e3a45d"/>
+                <stop offset="0.55" stop-color="#c6803b"/>
+                <stop offset="1" stop-color="#a16123"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Heading & Subtitle -->
+      <div class="preloader-copy">
+        <h1 class="preloader-title">Freshness is on the way!</h1>
+        <p class="preloader-subtitle">Preparing your shopping experience...</p>
+      </div>
+
+      <!-- Progress Bar & Percentage -->
+      <div class="preloader-progress-wrap">
+        <div class="preloader-progress-track">
+          <div class="preloader-progress-fill" id="preloaderBar"></div>
+        </div>
+        <div class="preloader-progress-meta">
+          <span class="preloader-status-label" id="preloaderStatus">Loading fresh produce...</span>
+          <span class="preloader-percent" id="preloaderPercent">0%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="top-badge">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h11A1.5 1.5 0 0 1 16 5.5V16H2V5.5Z" fill="#8de065" fill-opacity="0.22" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M16 8h3.6a1.5 1.5 0 0 1 1.15.54l1.9 2.28c.23.27.35.61.35.96V16h-7V8Z" fill="#8de065" fill-opacity="0.22" stroke="#ffffff" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="6.5" cy="17.5" r="2.2" fill="#123e19" stroke="#8de065" stroke-width="1.7"/>
+            <circle cx="18.5" cy="17.5" r="2.2" fill="#123e19" stroke="#8de065" stroke-width="1.7"/>
+          </svg>
+          Free Delivery on Orders Above ₹499
+        </span>
+        <span class="top-badge top-badge-accent">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 21c5-1.2 8.5-5.5 8.5-10.8 0-3.2-1-5.6-2.4-7.2-2.6 1-4.8 1.5-8.1 2.2C5.2 6.2 3.5 9.6 3.5 13.5 3.5 17.5 6.8 21 12 21Z" fill="#8de065" fill-opacity="0.28" stroke="#8de065" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M6.5 19.5C9 16 11.5 13.5 15.5 11.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          30 Min Express Delivery
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <a href="#track">Track Order</a>
+        <span class="divider-pipe">|</span>
+        <a href="#help">Help</a>
+        <span class="divider-pipe">|</span>
+        <a href="#login" id="loginTrigger">Login / Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="MR MART Home">
+        <div class="logo-icon">
+          <svg width="46" height="42" viewBox="0 0 52 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 15C20 8.5 25.5 3 32.5 3C32.5 9.5 28 15 22 15Z" fill="#63c73e"/>
+            <path d="M22 15C24.5 10.5 27.5 7.5 31 5.5" stroke="#184d1e" stroke-width="1.3" stroke-linecap="round" stroke-opacity="0.4"/>
+            <path d="M27.5 16C28.8 10 35 6.5 41.5 8.5C39.2 14.5 33.8 17.8 27.5 16Z" fill="#278e23"/>
+            <path d="M4 7.5H10.5L15.6 29.2C15.9 30.5 17 31.4 18.4 31.4H37.8C39.2 31.4 40.3 30.4 40.7 29.1L44 15.5H13" stroke="#15471c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.5 20.5H40.5" stroke="#2d9427" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M20 25.8H38.5" stroke="#2d9427" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="19.5" cy="38.5" r="3.4" fill="#15471c"/>
+            <circle cx="19.5" cy="38.5" r="1.3" fill="#ffffff"/>
+            <circle cx="36" cy="38.5" r="3.4" fill="#15471c"/>
+            <circle cx="36" cy="38.5" r="1.3" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">MR MART</span>
+          <span class="logo-subtitle">Shop Fresh. Live Healthy.</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <div class="nav-dropdown">
+          <a href="#products" class="nav-link">
+            Shop
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#products">Popular Products</a>
+            <a href="#offers">Fresh Fruits &amp; Veggies</a>
+            <a href="#organic">Organic Specials</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <a href="#categories" class="nav-link">
+            Categories
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#categories" data-filter="Fruits">Fruits</a>
+            <a href="#categories" data-filter="Vegetables">Vegetables</a>
+            <a href="#categories" data-filter="Dairy">Dairy</a>
+            <a href="#categories" data-filter="Snacks">Snacks</a>
+            <a href="#categories" data-filter="Beverages">Beverages</a>
+          </div>
+        </div>
+        <a href="#testimonials" class="nav-link">About</a>
+        <a href="#offers" class="nav-link">Offers</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-box" id="searchForm" role="search">
+          <input type="text" id="searchInput" placeholder="Search for products..." aria-label="Search for products" />
+          <button type="submit" aria-label="Search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+        </form>
+
+        <button class="cart-btn" id="cartToggleBtn" aria-label="Open shopping cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M2.5 3.5H5.5L8.2 15.8C8.4 16.7 9.2 17.3 10.1 17.3H18.8C19.7 17.3 20.5 16.7 20.7 15.8L22.3 8.2H7" stroke="#182b1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10.2" cy="20.6" r="1.4" fill="#182b1c"/>
+            <circle cx="18.6" cy="20.6" r="1.4" fill="#182b1c"/>
+          </svg>
+          <span class="cart-badge" id="cartCount">2</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#182b1c" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bannera-wrap" aria-hidden="true">
+      <img src="images/bannera.png" alt="" class="hero-bannera-img" />
+      <div class="hero-bannera-fade"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content" id="heroContent">
+        <p class="hero-eyebrow hero-anim-1">Fresh &amp; Healthy</p>
+        <h1 class="hero-title hero-anim-2">
+          Groceries
+          <span>at Your Doorstep</span>
+        </h1>
+        <p class="hero-subtitle hero-anim-3">Best Quality &nbsp;•&nbsp; Best Price &nbsp;•&nbsp; Anytime</p>
+        <a href="#products" class="btn-dark-pill btn-sheen hero-anim-4">
+          Shop Now
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Carousel Dots -->
+    <div class="hero-dots" aria-label="Hero slide selector">
+      <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+      <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+      <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+      <button class="dot" data-slide="3" aria-label="Slide 4"></button>
+      <button class="dot" data-slide="4" aria-label="Slide 5"></button>
+    </div>
+  </section>
+
+  <!-- 4-Feature Trust Strip -->
+  <section class="features-section reveal-section">
+    <div class="container">
+      <div class="features-bar">
+        <div class="feature-item">
+          <div class="feature-icon-badge">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M2 6.5A1.5 1.5 0 0 1 3.5 5h10A1.5 1.5 0 0 1 15 6.5V16H2V6.5Z" fill="#278e23" fill-opacity="0.18" stroke="#15471c" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M15 9h3.4c.44 0 .86.2 1.15.53l2.1 2.4c.22.26.35.59.35.93V16h-7V9Z" fill="#278e23" fill-opacity="0.18" stroke="#15471c" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="6.2" cy="17.5" r="2.2" fill="#ffffff" stroke="#15471c" stroke-width="1.9"/>
+              <circle cx="18.2" cy="17.5" r="2.2" fill="#ffffff" stroke="#15471c" stroke-width="1.9"/>
+              <path d="M4.5 9.5H10" stroke="#278e23" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <strong>Fast Delivery</strong>
+            <span>Across India</span>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon-badge">
+            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2.5L4.5 5.6V11.3C4.5 16.1 7.7 20.4 12 21.8C16.3 20.4 19.5 16.1 19.5 11.3V5.6L12 2.5Z" fill="#278e23" fill-opacity="0.18" stroke="#15471c" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8.8 12.2L11 14.4L15.4 9.8" stroke="#278e23" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <strong>Secure Payments</strong>
+            <span>100% Safe</span>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon-badge">
+            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 13V11.5C4 7.08 7.58 3.5 12 3.5C16.42 3.5 20 7.08 20 11.5V13" stroke="#15471c" stroke-width="1.9" stroke-linecap="round"/>
+              <rect x="2.8" y="12" width="3.7" height="6" rx="1.8" fill="#278e23" fill-opacity="0.2" stroke="#15471c" stroke-width="1.8"/>
+              <rect x="17.5" y="12" width="3.7" height="6" rx="1.8" fill="#278e23" fill-opacity="0.2" stroke="#15471c" stroke-width="1.8"/>
+              <path d="M18 18C18 20 16.4 21 14 21H12" stroke="#278e23" stroke-width="1.9" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <strong>24/7 Customer</strong>
+            <span>Support</span>
+          </div>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon-badge">
+            <svg width="25" height="25" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="9.5" r="6" fill="#278e23" fill-opacity="0.18" stroke="#15471c" stroke-width="1.8"/>
+              <path d="M8.5 14.5L7.5 21.5L12 19.2L16.5 21.5L15.5 14.5" stroke="#15471c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M12 6.3L13 8.3L15.2 8.6L13.6 10.1L14 12.3L12 11.2L10 12.3L10.4 10.1L8.8 8.6L11 8.3L12 6.3Z" fill="#278e23"/>
+            </svg>
+          </div>
+          <div class="feature-text">
+            <strong>Premium Quality</strong>
+            <span>Always</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Categories -->
+  <section class="categories-section reveal-section" id="categories">
+    <div class="container categories-layout">
+      <div class="categories-intro">
+        <h2>
+          Shop by
+          <span class="accent-underline-wrap">
+            Categories
+            <svg class="brush-underline" width="142" height="10" viewBox="0 0 142 10" fill="none" aria-hidden="true">
+              <path d="M2 7C42 2 98 1.5 140 6.5" stroke="#48b33b" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h2>
+        <p>Explore our wide range of fresh products</p>
+        <a href="#products" class="btn-outline-pill" id="viewAllCategories">
+          View All
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="categories-grid">
+        <a href="#products" class="category-card stagger-card" data-category="Fruits">
+          <div class="category-spotlight">
+            <img src="images/cat-fruits.jpg" alt="Fresh Fruits" />
+          </div>
+          <span class="cat-name">Fruits</span>
+          <small class="cat-meta">Fresh &amp; Juicy</small>
+        </a>
+
+        <a href="#products" class="category-card stagger-card" data-category="Vegetables">
+          <div class="category-spotlight">
+            <img src="images/cat-vegetables.jpg" alt="Fresh Vegetables" />
+          </div>
+          <span class="cat-name">Vegetables</span>
+          <small class="cat-meta">Farm Picked</small>
+        </a>
+
+        <a href="#products" class="category-card stagger-card" data-category="Dairy">
+          <div class="category-spotlight">
+            <img src="images/cat-dairy.jpg" alt="Fresh Dairy" />
+          </div>
+          <span class="cat-name">Dairy</span>
+          <small class="cat-meta">Pure &amp; Chilled</small>
+        </a>
+
+        <a href="#products" class="category-card stagger-card" data-category="Snacks">
+          <div class="category-spotlight">
+            <img src="images/cat-snacks.jpg" alt="Tasty Snacks" />
+          </div>
+          <span class="cat-name">Snacks</span>
+          <small class="cat-meta">Crispy Bites</small>
+        </a>
+
+        <a href="#products" class="category-card stagger-card" data-category="Beverages">
+          <div class="category-spotlight">
+            <img src="images/cat-beverages.jpg" alt="Fresh Beverages" />
+          </div>
+          <span class="cat-name">Beverages</span>
+          <small class="cat-meta">Cold Pressed</small>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mid-Page Promo Banner (50% OFF) -->
+  <section class="mid-banner-section reveal-section" id="offers">
+    <div class="container">
+      <div class="mid-banner">
+        <svg class="banner-leaf b-leaf-1" width="46" height="46" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M12 50C14 24 30 12 52 10C50 36 36 48 12 50Z" fill="#63b53e" fill-opacity="0.4"/>
+        </svg>
+        <svg class="banner-leaf b-leaf-2" width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M10 16C34 12 48 26 52 50C26 48 14 34 10 16Z" fill="#77c34f" fill-opacity="0.45"/>
+        </svg>
+
+        <div class="mid-banner-content">
+          <p class="mid-eyebrow">Get Up to</p>
+          <h2 class="mid-offer">50% OFF</h2>
+          <p class="mid-sub">On Fresh Fruits &amp; Vegetables</p>
+          <a href="#products" class="btn-dark-pill btn-sheen">
+            Shop Fresh
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="mid-banner-visual">
+          <img src="images/promo-basket.jpg" alt="Wicker basket full of fresh fruits and vegetables" class="mid-basket-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Products -->
+  <section class="products-section reveal-section" id="products">
+    <div class="container">
+      <div class="section-header-row">
+        <h2 class="section-title">
+          Popular
+          <span class="accent-underline-wrap">
+            Products
+            <svg class="brush-underline" width="128" height="9" viewBox="0 0 128 9" fill="none" aria-hidden="true">
+              <path d="M2 6.5C36 2 88 1.5 126 6" stroke="#48b33b" stroke-width="2.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h2>
+        <a href="#products" class="view-all-link" id="resetFilterLink">
+          View All
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Product 1 -->
+        <article class="product-card stagger-card" data-name="Fresh Red Apples" data-category="Fruits" data-price="120" data-old-price="150" data-unit="1 kg" data-image="images/prod-apples.jpg">
+          <div class="product-top">
+            <span class="discount-badge">20% OFF</span>
+            <button class="wishlist-btn" aria-label="Add Fresh Red Apples to wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-img-wrap">
+            <img src="images/prod-apples.jpg" alt="Fresh Red Apples" />
+          </div>
+          <div class="product-meta-row">
+            <span class="product-unit">1 kg</span>
+            <span class="product-rating">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+          </div>
+          <h3 class="product-name">Fresh Red Apples</h3>
+          <div class="product-price">
+            <span class="price-now">₹120</span>
+            <span class="price-old">₹150</span>
+            <span class="price-save">Save ₹30</span>
+          </div>
+          <button class="btn-add-cart btn-sheen" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Add to Cart</span>
+          </button>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card stagger-card" data-name="Banana" data-category="Fruits" data-price="45" data-old-price="53" data-unit="1 kg" data-image="images/prod-banana.jpg">
+          <div class="product-top">
+            <span class="discount-badge">15% OFF</span>
+            <button class="wishlist-btn" aria-label="Add Banana to wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-img-wrap">
+            <img src="images/prod-banana.jpg" alt="Banana" />
+          </div>
+          <div class="product-meta-row">
+            <span class="product-unit">1 kg</span>
+            <span class="product-rating">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+          </div>
+          <h3 class="product-name">Banana</h3>
+          <div class="product-price">
+            <span class="price-now">₹45</span>
+            <span class="price-old">₹53</span>
+            <span class="price-save">Save ₹8</span>
+          </div>
+          <button class="btn-add-cart btn-sheen" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Add to Cart</span>
+          </button>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card stagger-card" data-name="Tomato" data-category="Vegetables" data-price="40" data-old-price="53" data-unit="1 kg" data-image="images/prod-tomato.jpg">
+          <div class="product-top">
+            <span class="discount-badge">25% OFF</span>
+            <button class="wishlist-btn" aria-label="Add Tomato to wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-img-wrap">
+            <img src="images/prod-tomato.jpg" alt="Tomato" />
+          </div>
+          <div class="product-meta-row">
+            <span class="product-unit">1 kg</span>
+            <span class="product-rating">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.7
+            </span>
+          </div>
+          <h3 class="product-name">Tomato</h3>
+          <div class="product-price">
+            <span class="price-now">₹40</span>
+            <span class="price-old">₹53</span>
+            <span class="price-save">Save ₹13</span>
+          </div>
+          <button class="btn-add-cart btn-sheen" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Add to Cart</span>
+          </button>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card stagger-card" data-name="Potato" data-category="Vegetables" data-price="32" data-old-price="39" data-unit="1 kg" data-image="images/prod-potato.jpg">
+          <div class="product-top">
+            <span class="discount-badge">18% OFF</span>
+            <button class="wishlist-btn" aria-label="Add Potato to wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-img-wrap">
+            <img src="images/prod-potato.jpg" alt="Potato" />
+          </div>
+          <div class="product-meta-row">
+            <span class="product-unit">1 kg</span>
+            <span class="product-rating">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+          </div>
+          <h3 class="product-name">Potato</h3>
+          <div class="product-price">
+            <span class="price-now">₹32</span>
+            <span class="price-old">₹39</span>
+            <span class="price-save">Save ₹7</span>
+          </div>
+          <button class="btn-add-cart btn-sheen" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Add to Cart</span>
+          </button>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card stagger-card" data-name="Onion" data-category="Vegetables" data-price="34" data-old-price="44" data-unit="1 kg" data-image="images/prod-onion.jpg">
+          <div class="product-top">
+            <span class="discount-badge">22% OFF</span>
+            <button class="wishlist-btn" aria-label="Add Onion to wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="product-img-wrap">
+            <img src="images/prod-onion.jpg" alt="Onion" />
+          </div>
+          <div class="product-meta-row">
+            <span class="product-unit">1 kg</span>
+            <span class="product-rating">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+          </div>
+          <h3 class="product-name">Onion</h3>
+          <div class="product-price">
+            <span class="price-now">₹34</span>
+            <span class="price-old">₹44</span>
+            <span class="price-save">Save ₹10</span>
+          </div>
+          <button class="btn-add-cart btn-sheen" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Add to Cart</span>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual Split Promo Banners -->
+  <section class="dual-banners-section reveal-section" id="organic">
+    <div class="container dual-banners-grid">
+      <!-- Left Banner -->
+      <div class="promo-split-card promo-organic">
+        <div class="promo-split-text">
+          <h3>Flat 30% OFF</h3>
+          <p>On Organic Products</p>
+          <a href="#products" class="btn-dark-pill btn-sheen">
+            Shop Now
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+        <div class="promo-split-visual">
+          <img src="images/promo-organic.jpg" alt="Bowl of fresh organic vegetables" class="split-img" />
+          <div class="organic-seal" aria-label="100% Organic">
+            <svg width="74" height="74" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="40" r="36" fill="#f7efcf" stroke="#2d7a22" stroke-width="2.5" stroke-dasharray="5 3"/>
+              <circle cx="40" cy="40" r="30" fill="#efe3ba" stroke="#4da63b" stroke-width="1"/>
+              <text x="40" y="37" text-anchor="middle" fill="#174d16" font-family="Poppins, sans-serif" font-size="16" font-weight="800">100%</text>
+              <text x="40" y="52" text-anchor="middle" fill="#236b1e" font-family="Poppins, sans-serif" font-size="11.5" font-weight="700">Organic</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Banner -->
+      <div class="promo-split-card promo-delivery">
+        <div class="promo-split-text">
+          <h3>Free Delivery</h3>
+          <p>on Orders Above ₹499</p>
+          <a href="#products" class="btn-dark-pill btn-teal-dark btn-sheen">
+            Shop Now
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+        <div class="promo-split-visual">
+          <img src="images/promo-scooter.jpg" alt="MR MART scooter delivery rider" class="split-img scooter-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Trusted Brands -->
+  <section class="brands-section reveal-section">
+    <div class="container">
+      <h2 class="centered-title">Our Trusted Brands</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-arrow" id="brandsPrev" aria-label="Previous brands">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <div class="brands-track" id="brandsTrack">
+          <!-- Amul SVG -->
+          <div class="brand-card" title="Amul">
+            <svg width="110" height="36" viewBox="0 0 110 36" fill="none" aria-label="Amul">
+              <text x="55" y="26" text-anchor="middle" fill="#d91f26" font-family="Georgia, serif" font-style="italic" font-weight="800" font-size="25" letter-spacing="-0.5">Amul</text>
+            </svg>
+          </div>
+
+          <!-- TATA Salt SVG -->
+          <div class="brand-card" title="TATA Salt">
+            <svg width="64" height="54" viewBox="0 0 64 54" fill="none" aria-label="TATA Salt">
+              <ellipse cx="32" cy="27" rx="24" ry="23" fill="#462816" stroke="#d59c56" stroke-width="2.2"/>
+              <ellipse cx="32" cy="27" rx="20" ry="19" stroke="#f0c888" stroke-width="0.9" stroke-dasharray="2 2"/>
+              <text x="32" y="24" text-anchor="middle" fill="#ffffff" font-family="Poppins, sans-serif" font-weight="800" font-size="11.5" letter-spacing="0.6">TATA</text>
+              <text x="32" y="37" text-anchor="middle" fill="#ffe2a8" font-family="Poppins, sans-serif" font-weight="600" font-size="10">Salt</text>
+            </svg>
+          </div>
+
+          <!-- Lay's SVG -->
+          <div class="brand-card" title="Lay's">
+            <svg width="78" height="52" viewBox="0 0 78 52" fill="none" aria-label="Lay's">
+              <circle cx="39" cy="26" r="21" fill="url(#laysGold)"/>
+              <path d="M12 24L64 15L66 29L14 38Z" fill="#d92027"/>
+              <text x="39" y="30" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-style="italic" font-weight="800" font-size="15.5" transform="rotate(-8 39 26)">Lay's</text>
+              <defs>
+                <radialGradient id="laysGold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(36 22) rotate(45) scale(24)">
+                  <stop stop-color="#ffe74c"/>
+                  <stop offset="1" stop-color="#f3ad00"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <!-- Dabur SVG -->
+          <div class="brand-card" title="Dabur">
+            <svg width="90" height="48" viewBox="0 0 90 48" fill="none" aria-label="Dabur">
+              <path d="M45 5C36 5 29 11 29 18.5C29 22 32.5 24 37 24H53C57.5 24 61 22 61 18.5C61 11 54 5 45 5Z" fill="#2d9427"/>
+              <circle cx="38" cy="14" r="4" fill="#5fd149" fill-opacity="0.45"/>
+              <circle cx="51" cy="15" r="3.5" fill="#5fd149" fill-opacity="0.45"/>
+              <path d="M45 11V27M45 20L39 15M45 19L51 15" stroke="#854018" stroke-width="2.2" stroke-linecap="round"/>
+              <text x="45" y="42" text-anchor="middle" fill="#cf2428" font-family="Poppins, sans-serif" font-weight="800" font-size="15.5">Dabur</text>
+            </svg>
+          </div>
+
+          <!-- Tropicana SVG -->
+          <div class="brand-card" title="Tropicana">
+            <svg width="114" height="48" viewBox="0 0 114 48" fill="none" aria-label="Tropicana">
+              <path d="M59 10C65 7 71 7 75 11C70 15 64 15 59 10Z" fill="#46b635"/>
+              <path d="M57 12C53 8 47 8 44 12C48 15 53 15 57 12Z" fill="#278e23"/>
+              <text x="57" y="33" text-anchor="middle" fill="#176a23" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="18.5">Tropicana</text>
+            </svg>
+          </div>
+
+          <!-- BRITANNIA SVG -->
+          <div class="brand-card" title="BRITANNIA">
+            <svg width="116" height="38" viewBox="0 0 116 38" fill="none" aria-label="BRITANNIA">
+              <rect x="4" y="6" width="108" height="26" rx="5" fill="#d72027"/>
+              <path d="M84 6H107C109.8 6 112 8.2 112 11V27C112 29.8 109.8 32 107 32H84V6Z" fill="#1e8836"/>
+              <text x="45" y="23" text-anchor="middle" fill="#ffffff" font-family="Poppins, sans-serif" font-weight="800" font-size="11" letter-spacing="0.7">BRITANNIA</text>
+              <path d="M98 13L99.5 16.5L103.2 17L100.5 19.5L101.2 23.2L98 21.4L94.8 23.2L95.5 19.5L92.8 17L96.5 16.5L98 13Z" fill="#ffd94a"/>
+            </svg>
+          </div>
+        </div>
+
+        <button class="carousel-arrow" id="brandsNext" aria-label="Next brands">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Our Customers Say -->
+  <section class="testimonials-section reveal-section" id="testimonials">
+    <div class="container">
+      <h2 class="centered-title">What Our Customers Say</h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-arrow" id="testPrev" aria-label="Previous testimonials">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <div class="testimonials-grid" id="testimonialsGrid">
+          <article class="testimonial-card stagger-card">
+            <svg class="quote-watermark" width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+              <path d="M6.5 22H0V13C0 5.5 4.2 1.2 11 0L12.5 3.6C8.4 4.8 6.5 7.4 6.5 11H11V22H6.5ZM23.5 22H17V13C17 5.5 21.2 1.2 28 0L29.5 3.6C25.4 4.8 23.5 7.4 23.5 11H28V22H23.5Z" fill="#278e23" fill-opacity="0.1"/>
+            </svg>
+            <img src="images/avatar-priya.jpg" alt="Priya Sharma" class="customer-avatar" />
+            <div class="testimonial-body">
+              <p class="testimonial-quote">"Great quality and super fast delivery. Highly recommended!"</p>
+              <div class="customer-meta">
+                <strong>Priya Sharma</strong>
+                <span class="verified-tag">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#278e23" aria-hidden="true"><path d="M12 2L14.9 4.6L18.7 4.4L19.6 8.1L22.5 10.6L21 14.1L22 17.8L18.6 19.6L16.7 22.8L13 21.7L9.3 22.8L7.4 19.6L4 17.8L5 14.1L3.5 10.6L6.4 8.1L7.3 4.4L11.1 4.6L12 2Z"/><path d="M9 12.2L11 14.2L15.5 9.7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                  Verified Buyer
+                </span>
+              </div>
+              <div class="stars-row" aria-label="5 out of 5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card stagger-card">
+            <svg class="quote-watermark" width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+              <path d="M6.5 22H0V13C0 5.5 4.2 1.2 11 0L12.5 3.6C8.4 4.8 6.5 7.4 6.5 11H11V22H6.5ZM23.5 22H17V13C17 5.5 21.2 1.2 28 0L29.5 3.6C25.4 4.8 23.5 7.4 23.5 11H28V22H23.5Z" fill="#278e23" fill-opacity="0.1"/>
+            </svg>
+            <img src="images/avatar-rahul.jpg" alt="Rahul Mehta" class="customer-avatar" />
+            <div class="testimonial-body">
+              <p class="testimonial-quote">"Fresh products at best prices. Love shopping here!"</p>
+              <div class="customer-meta">
+                <strong>Rahul Mehta</strong>
+                <span class="verified-tag">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#278e23" aria-hidden="true"><path d="M12 2L14.9 4.6L18.7 4.4L19.6 8.1L22.5 10.6L21 14.1L22 17.8L18.6 19.6L16.7 22.8L13 21.7L9.3 22.8L7.4 19.6L4 17.8L5 14.1L3.5 10.6L6.4 8.1L7.3 4.4L11.1 4.6L12 2Z"/><path d="M9 12.2L11 14.2L15.5 9.7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                  Verified Buyer
+                </span>
+              </div>
+              <div class="stars-row" aria-label="5 out of 5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card stagger-card">
+            <svg class="quote-watermark" width="28" height="22" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+              <path d="M6.5 22H0V13C0 5.5 4.2 1.2 11 0L12.5 3.6C8.4 4.8 6.5 7.4 6.5 11H11V22H6.5ZM23.5 22H17V13C17 5.5 21.2 1.2 28 0L29.5 3.6C25.4 4.8 23.5 7.4 23.5 11H28V22H23.5Z" fill="#278e23" fill-opacity="0.1"/>
+            </svg>
+            <img src="images/avatar-sneha.jpg" alt="Sneha Patel" class="customer-avatar" />
+            <div class="testimonial-body">
+              <p class="testimonial-quote">"Easy to use website and excellent service."</p>
+              <div class="customer-meta">
+                <strong>Sneha Patel</strong>
+                <span class="verified-tag">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#278e23" aria-hidden="true"><path d="M12 2L14.9 4.6L18.7 4.4L19.6 8.1L22.5 10.6L21 14.1L22 17.8L18.6 19.6L16.7 22.8L13 21.7L9.3 22.8L7.4 19.6L4 17.8L5 14.1L3.5 10.6L6.4 8.1L7.3 4.4L11.1 4.6L12 2Z"/><path d="M9 12.2L11 14.2L15.5 9.7" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+                  Verified Buyer
+                </span>
+              </div>
+              <div class="stars-row" aria-label="5 out of 5 stars">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#f5b914"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="carousel-arrow" id="testNext" aria-label="Next testimonials">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe to Newsletter -->
+  <section class="newsletter-section reveal-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <svg class="newsletter-spark" width="38" height="38" viewBox="0 0 42 46" fill="none" aria-hidden="true">
+          <path d="M10 18L22 5" stroke="#4cc43f" stroke-width="3" stroke-linecap="round"/>
+          <path d="M16 27L35 16" stroke="#4cc43f" stroke-width="3" stroke-linecap="round"/>
+          <path d="M18 37L33 34" stroke="#4cc43f" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+
+        <div class="newsletter-left">
+          <div class="paper-plane-icon" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="22" fill="rgba(255,255,255,0.08)" stroke="rgba(142,224,123,0.28)" stroke-width="1.2"/>
+              <path d="M36 12L21 27" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              <path d="M36 12L26.5 36L21 27L12 21.5L36 12Z" fill="rgba(255,255,255,0.18)" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3>Subscribe to Our Newsletter</h3>
+            <p>Get latest offers, updates and healthy living tips.</p>
+          </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address" />
+          <button type="submit" class="btn-subscribe btn-sheen">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <a href="#top" class="footer-logo">
+          <svg width="42" height="38" viewBox="0 0 52 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 15C20 8.5 25.5 3 32.5 3C32.5 9.5 28 15 22 15Z" fill="#63d143"/>
+            <path d="M27.5 16C28.8 10 35 6.5 41.5 8.5C39.2 14.5 33.8 17.8 27.5 16Z" fill="#3da82e"/>
+            <path d="M4 7.5H10.5L15.6 29.2C15.9 30.5 17 31.4 18.4 31.4H37.8C39.2 31.4 40.3 30.4 40.7 29.1L44 15.5H13" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18.5 20.5H40.5" stroke="#63d143" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M20 25.8H38.5" stroke="#63d143" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="19.5" cy="38.5" r="3.4" fill="#ffffff"/>
+            <circle cx="36" cy="38.5" r="3.4" fill="#ffffff"/>
+          </svg>
+          <div>
+            <span class="footer-logo-title">MR MART</span>
+            <span class="footer-logo-sub">Shop Fresh. Live Healthy.</span>
+          </div>
+        </a>
+        <p class="footer-desc">
+          Your trusted online grocery store.<br />
+          for fresh and quality products.
+        </p>
+        <div class="social-row">
+          <a href="#facebook" aria-label="Facebook" class="social-circle social-fb">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M15 3h-3a5 5 0 0 0-5 5v3H4v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3Z"/></svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram" class="social-circle social-ig">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#youtube" aria-label="YouTube" class="social-circle social-yt">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#FF0000"></polygon></svg>
+          </a>
+          <a href="#twitter" aria-label="X" class="social-circle social-x">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#linkedin" aria-label="LinkedIn" class="social-circle social-li">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM3.5 8.5h3v12h-3v-12Zm6 0h2.88v1.64h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v5.32h-3v-4.72c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48v4.8h-3v-12Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#testimonials">About</a></li>
+          <li><a href="#footer">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="footer-col">
+        <h4>Customer Support</h4>
+        <ul class="support-list">
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8ee07b" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            +91 98765 43210
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8ee07b" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            support@mrmart.in
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8ee07b" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            Mon - Sat: 9 AM - 9 PM
+          </li>
+        </ul>
+      </div>
+
+      <!-- Follow Us -->
+      <div class="footer-col footer-follow">
+        <svg class="footer-spark" width="30" height="28" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+          <path d="M6 16L14 5" stroke="#47b83b" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M16 18L26 10" stroke="#47b83b" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <h4>Follow Us</h4>
+        <div class="social-row">
+          <a href="#facebook" aria-label="Facebook" class="social-circle social-fb">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M15 3h-3a5 5 0 0 0-5 5v3H4v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3Z"/></svg>
+          </a>
+          <a href="#instagram" aria-label="Instagram" class="social-circle social-ig">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#youtube" aria-label="YouTube" class="social-circle social-yt">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#FF0000"></polygon></svg>
+          </a>
+          <a href="#twitter" aria-label="X" class="social-circle social-x">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#linkedin" aria-label="LinkedIn" class="social-circle social-li">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002ZM3.5 8.5h3v12h-3v-12Zm6 0h2.88v1.64h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.6v5.32h-3v-4.72c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48v4.8h-3v-12Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 MR MART. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#privacy">Privacy Policy</a>
+          <span>|</span>
+          <a href="#terms">Terms &amp; Conditions</a>
+          <span>|</span>
+          <a href="#refund">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="cart-drawer-header">
+      <h3>Your Basket (<span id="drawerCount">2</span>)</h3>
+      <button class="close-cart-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="free-delivery-progress" id="deliveryProgressText">
+      Add ₹334 more for Free Delivery!
+    </div>
+    <div class="cart-items-list" id="cartItemsList"></div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">₹165</strong>
+      </div>
+      <button class="btn-checkout btn-sheen" id="checkoutBtn" type="button">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
